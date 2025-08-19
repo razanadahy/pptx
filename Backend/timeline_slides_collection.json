@@ -1,0 +1,924 @@
+{
+  "title": "Collection Timeline Slides",
+  "author": "Claude Code",
+  "company": "Professional Templates",
+  "slides": [
+    {
+      "title": "Timeline Horizontale Simple",
+      "layout": "blank",
+      "background_color": {"r": 243, "g": 240, "b": 230},
+      "texts": [
+        {
+          "content": "TIMELINE PROJET",
+          "position": {"x": 1.5, "y": 0.8, "width": 7.0, "height": 0.7},
+          "font": {
+            "name": "Arial",
+            "size": 28,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "JAN",
+          "position": {"x": 1.5, "y": 2.8, "width": 1.2, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Lancement",
+          "position": {"x": 1.5, "y": 3.4, "width": 1.2, "height": 0.6},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "MAR",
+          "position": {"x": 3.2, "y": 2.8, "width": 1.2, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Developpement",
+          "position": {"x": 3.2, "y": 3.4, "width": 1.2, "height": 0.6},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "JUN",
+          "position": {"x": 4.9, "y": 2.8, "width": 1.2, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Tests",
+          "position": {"x": 4.9, "y": 3.4, "width": 1.2, "height": 0.6},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "SEP",
+          "position": {"x": 6.6, "y": 2.8, "width": 1.2, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Lancement",
+          "position": {"x": 6.6, "y": 3.4, "width": 1.2, "height": 0.6},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "center"
+        }
+      ],
+      "shapes": [
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 0.5, "y": 0.5, "width": 0.2, "height": 6.0},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 1.9, "y": 2.4, "width": 0.4, "height": 0.4},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 3.6, "y": 2.4, "width": 0.4, "height": 0.4},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 5.3, "y": 2.4, "width": 0.4, "height": 0.4},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 7.0, "y": 2.4, "width": 0.4, "height": 0.4},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        }
+      ],
+      "lines": [
+        {
+          "start_x": 2.1, "start_y": 2.6, "end_x": 3.6, "end_y": 2.6,
+          "color": {"r": 84, "g": 84, "b": 84},
+          "width": 3,
+          "style": "solid"
+        },
+        {
+          "start_x": 3.8, "start_y": 2.6, "end_x": 5.3, "end_y": 2.6,
+          "color": {"r": 84, "g": 84, "b": 84},
+          "width": 3,
+          "style": "solid"
+        },
+        {
+          "start_x": 5.5, "start_y": 2.6, "end_x": 7.0, "end_y": 2.6,
+          "color": {"r": 84, "g": 84, "b": 84},
+          "width": 3,
+          "style": "solid"
+        }
+      ]
+    },
+    {
+      "title": "Timeline Verticale avec Etapes",
+      "layout": "blank",
+      "background_color": {"r": 243, "g": 240, "b": 230},
+      "texts": [
+        {
+          "content": "ROADMAP 2024",
+          "position": {"x": 1.5, "y": 0.8, "width": 7.0, "height": 0.7},
+          "font": {
+            "name": "Arial",
+            "size": 28,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Q1 2024",
+          "position": {"x": 1.5, "y": 2.0, "width": 1.5, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 16,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Analyse des besoins et definition du cahier des charges",
+          "position": {"x": 3.2, "y": 1.9, "width": 4.5, "height": 0.7},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Q2 2024",
+          "position": {"x": 1.5, "y": 3.0, "width": 1.5, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 16,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Conception et architecture technique du systeme",
+          "position": {"x": 3.2, "y": 2.9, "width": 4.5, "height": 0.7},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Q3 2024",
+          "position": {"x": 1.5, "y": 4.0, "width": 1.5, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 16,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Developpement et integration des modules principaux",
+          "position": {"x": 3.2, "y": 3.9, "width": 4.5, "height": 0.7},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Q4 2024",
+          "position": {"x": 1.5, "y": 5.0, "width": 1.5, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 16,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Tests finaux et deploiement en production",
+          "position": {"x": 3.2, "y": 4.9, "width": 4.5, "height": 0.7},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "left"
+        }
+      ],
+      "shapes": [
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 0.5, "y": 0.5, "width": 0.2, "height": 6.0},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 2.9, "y": 2.0, "width": 0.3, "height": 0.3},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 2.9, "y": 3.0, "width": 0.3, "height": 0.3},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 2.9, "y": 4.0, "width": 0.3, "height": 0.3},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 2.9, "y": 5.0, "width": 0.3, "height": 0.3},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        }
+      ],
+      "lines": [
+        {
+          "start_x": 3.05, "start_y": 2.3, "end_x": 3.05, "end_y": 3.0,
+          "color": {"r": 84, "g": 84, "b": 84},
+          "width": 3,
+          "style": "solid"
+        },
+        {
+          "start_x": 3.05, "start_y": 3.3, "end_x": 3.05, "end_y": 4.0,
+          "color": {"r": 84, "g": 84, "b": 84},
+          "width": 3,
+          "style": "solid"
+        },
+        {
+          "start_x": 3.05, "start_y": 4.3, "end_x": 3.05, "end_y": 5.0,
+          "color": {"r": 84, "g": 84, "b": 84},
+          "width": 3,
+          "style": "solid"
+        }
+      ]
+    },
+    {
+      "title": "Timeline Gantt Style",
+      "layout": "blank",
+      "background_color": {"r": 243, "g": 240, "b": 230},
+      "texts": [
+        {
+          "content": "PLANNING DETAILLE",
+          "position": {"x": 1.5, "y": 0.8, "width": 7.0, "height": 0.7},
+          "font": {
+            "name": "Arial",
+            "size": 28,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "JAN",
+          "position": {"x": 3.5, "y": 1.6, "width": 0.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "FEV",
+          "position": {"x": 4.5, "y": 1.6, "width": 0.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "MAR",
+          "position": {"x": 5.5, "y": 1.6, "width": 0.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "AVR",
+          "position": {"x": 6.5, "y": 1.6, "width": 0.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Recherche",
+          "position": {"x": 1.5, "y": 2.3, "width": 1.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": false,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Design",
+          "position": {"x": 1.5, "y": 3.0, "width": 1.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": false,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Developpement",
+          "position": {"x": 1.5, "y": 3.7, "width": 1.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": false,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Tests",
+          "position": {"x": 1.5, "y": 4.4, "width": 1.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": false,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        }
+      ],
+      "shapes": [
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 0.5, "y": 0.5, "width": 0.2, "height": 6.0},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 3.5, "y": 2.2, "width": 1.5, "height": 0.5},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 4.5, "y": 2.9, "width": 1.5, "height": 0.5},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.7},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 5.0, "y": 3.6, "width": 2.0, "height": 0.5},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.5},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 6.5, "y": 4.3, "width": 1.0, "height": 0.5},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.3},
+          "border_width": 0
+        }
+      ]
+    },
+    {
+      "title": "Timeline Milestone avec Progres",
+      "layout": "blank",
+      "background_color": {"r": 243, "g": 240, "b": 230},
+      "texts": [
+        {
+          "content": "MILESTONES PROJET",
+          "position": {"x": 1.5, "y": 0.8, "width": 7.0, "height": 0.7},
+          "font": {
+            "name": "Arial",
+            "size": 28,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "✓",
+          "position": {"x": 1.6, "y": 2.4, "width": 0.6, "height": 0.6},
+          "font": {
+            "name": "Arial",
+            "size": 24,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Kick-off\n15 Jan",
+          "position": {"x": 1.2, "y": 3.2, "width": 1.4, "height": 0.8},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "✓",
+          "position": {"x": 3.3, "y": 2.4, "width": 0.6, "height": 0.6},
+          "font": {
+            "name": "Arial",
+            "size": 24,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Design\n28 Feb",
+          "position": {"x": 2.9, "y": 3.2, "width": 1.4, "height": 0.8},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "◐",
+          "position": {"x": 5.0, "y": 2.4, "width": 0.6, "height": 0.6},
+          "font": {
+            "name": "Arial",
+            "size": 24,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Beta\n15 Apr",
+          "position": {"x": 4.6, "y": 3.2, "width": 1.4, "height": 0.8},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "○",
+          "position": {"x": 6.7, "y": 2.4, "width": 0.6, "height": 0.6},
+          "font": {
+            "name": "Arial",
+            "size": 24,
+            "bold": true,
+            "color": {"r": 150, "g": 150, "b": 150}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Release\n30 Jun",
+          "position": {"x": 6.3, "y": 3.2, "width": 1.4, "height": 0.8},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 150, "g": 150, "b": 150}
+          },
+          "alignment": "center"
+        }
+      ],
+      "shapes": [
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 0.5, "y": 0.5, "width": 0.2, "height": 6.0},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 1.5, "y": 2.3, "width": 0.8, "height": 0.8},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.2},
+          "border_color": {"r": 84, "g": 84, "b": 84},
+          "border_width": 3
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 3.2, "y": 2.3, "width": 0.8, "height": 0.8},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.2},
+          "border_color": {"r": 84, "g": 84, "b": 84},
+          "border_width": 3
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 4.9, "y": 2.3, "width": 0.8, "height": 0.8},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.2},
+          "border_color": {"r": 84, "g": 84, "b": 84},
+          "border_width": 3
+        },
+        {
+          "shape_type": "circle",
+          "position": {"x": 6.6, "y": 2.3, "width": 0.8, "height": 0.8},
+          "fill_color": {"r": 200, "g": 200, "b": 200, "alpha": 0.2},
+          "border_color": {"r": 150, "g": 150, "b": 150},
+          "border_width": 3
+        }
+      ],
+      "lines": [
+        {
+          "start_x": 2.3, "start_y": 2.7, "end_x": 3.2, "end_y": 2.7,
+          "color": {"r": 84, "g": 84, "b": 84},
+          "width": 4,
+          "style": "solid"
+        },
+        {
+          "start_x": 4.0, "start_y": 2.7, "end_x": 4.9, "end_y": 2.7,
+          "color": {"r": 84, "g": 84, "b": 84},
+          "width": 4,
+          "style": "solid"
+        },
+        {
+          "start_x": 5.7, "start_y": 2.7, "end_x": 6.6, "end_y": 2.7,
+          "color": {"r": 150, "g": 150, "b": 150},
+          "width": 4,
+          "style": "dashed"
+        }
+      ]
+    },
+    {
+      "title": "Timeline Processus avec Fleches",
+      "layout": "blank",
+      "background_color": {"r": 243, "g": 240, "b": 230},
+      "texts": [
+        {
+          "content": "PROCESSUS DE LIVRAISON",
+          "position": {"x": 1.5, "y": 0.8, "width": 7.0, "height": 0.7},
+          "font": {
+            "name": "Arial",
+            "size": 28,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "ANALYSE",
+          "position": {"x": 1.5, "y": 2.8, "width": 1.4, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "2 semaines",
+          "position": {"x": 1.5, "y": 3.4, "width": 1.4, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 11,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "DESIGN",
+          "position": {"x": 3.6, "y": 2.8, "width": 1.4, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "3 semaines",
+          "position": {"x": 3.6, "y": 3.4, "width": 1.4, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 11,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "DEV",
+          "position": {"x": 5.7, "y": 2.8, "width": 1.4, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 14,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "6 semaines",
+          "position": {"x": 5.7, "y": 3.4, "width": 1.4, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 11,
+            "bold": false,
+            "color": {"r": 100, "g": 100, "b": 100}
+          },
+          "alignment": "center"
+        }
+      ],
+      "shapes": [
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 0.5, "y": 0.5, "width": 0.2, "height": 6.0},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 1.5, "y": 2.2, "width": 1.4, "height": 1.8},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.1},
+          "border_color": {"r": 84, "g": 84, "b": 84},
+          "border_width": 2
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 3.6, "y": 2.2, "width": 1.4, "height": 1.8},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.1},
+          "border_color": {"r": 84, "g": 84, "b": 84},
+          "border_width": 2
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 5.7, "y": 2.2, "width": 1.4, "height": 1.8},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.1},
+          "border_color": {"r": 84, "g": 84, "b": 84},
+          "border_width": 2
+        }
+      ],
+      "lines": [
+        {
+          "start_x": 2.9, "start_y": 3.1, "end_x": 3.6, "end_y": 3.1,
+          "color": {"r": 84, "g": 84, "b": 84},
+          "width": 3,
+          "style": "solid",
+          "arrow_end": true
+        },
+        {
+          "start_x": 5.0, "start_y": 3.1, "end_x": 5.7, "end_y": 3.1,
+          "color": {"r": 84, "g": 84, "b": 84},
+          "width": 3,
+          "style": "solid",
+          "arrow_end": true
+        }
+      ]
+    },
+    {
+      "title": "Timeline Comparaison Avant-Apres",
+      "layout": "blank",
+      "background_color": {"r": 243, "g": 240, "b": 230},
+      "texts": [
+        {
+          "content": "EVOLUTION TEMPORELLE",
+          "position": {"x": 1.5, "y": 0.8, "width": 7.0, "height": 0.7},
+          "font": {
+            "name": "Arial",
+            "size": 28,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "AVANT",
+          "position": {"x": 1.5, "y": 1.8, "width": 7.0, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 18,
+            "bold": true,
+            "color": {"r": 150, "g": 150, "b": 150}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Phase 1",
+          "position": {"x": 2.0, "y": 2.5, "width": 1.0, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 120, "g": 120, "b": 120}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Phase 2",
+          "position": {"x": 4.5, "y": 2.5, "width": 1.0, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 120, "g": 120, "b": 120}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Phase 3",
+          "position": {"x": 6.5, "y": 2.5, "width": 1.0, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 120, "g": 120, "b": 120}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "6 mois",
+          "position": {"x": 7.8, "y": 2.5, "width": 0.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": true,
+            "color": {"r": 150, "g": 50, "b": 50}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "APRES",
+          "position": {"x": 1.5, "y": 3.6, "width": 7.0, "height": 0.5},
+          "font": {
+            "name": "Arial",
+            "size": 18,
+            "bold": true,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "left"
+        },
+        {
+          "content": "Phase 1",
+          "position": {"x": 2.0, "y": 4.3, "width": 0.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Phase 2",
+          "position": {"x": 3.2, "y": 4.3, "width": 0.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "Phase 3",
+          "position": {"x": 4.4, "y": 4.3, "width": 0.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": false,
+            "color": {"r": 84, "g": 84, "b": 84}
+          },
+          "alignment": "center"
+        },
+        {
+          "content": "3 mois",
+          "position": {"x": 5.5, "y": 4.3, "width": 0.8, "height": 0.4},
+          "font": {
+            "name": "Arial",
+            "size": 12,
+            "bold": true,
+            "color": {"r": 50, "g": 150, "b": 50}
+          },
+          "alignment": "center"
+        }
+      ],
+      "shapes": [
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 0.5, "y": 0.5, "width": 0.2, "height": 6.0},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 1.0},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 2.0, "y": 2.3, "width": 1.0, "height": 0.6},
+          "fill_color": {"r": 150, "g": 150, "b": 150, "alpha": 0.5},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 4.5, "y": 2.3, "width": 1.0, "height": 0.6},
+          "fill_color": {"r": 150, "g": 150, "b": 150, "alpha": 0.5},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 6.5, "y": 2.3, "width": 1.0, "height": 0.6},
+          "fill_color": {"r": 150, "g": 150, "b": 150, "alpha": 0.5},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 2.0, "y": 4.1, "width": 0.8, "height": 0.6},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.8},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 3.2, "y": 4.1, "width": 0.8, "height": 0.6},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.8},
+          "border_width": 0
+        },
+        {
+          "shape_type": "rectangle",
+          "position": {"x": 4.4, "y": 4.1, "width": 0.8, "height": 0.6},
+          "fill_color": {"r": 84, "g": 84, "b": 84, "alpha": 0.8},
+          "border_width": 0
+        }
+      ]
+    }
+  ]
+}
